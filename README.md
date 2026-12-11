@@ -41,4 +41,4 @@ food-shelf-life-tracker
 ## Future Improvements
 - Add search and filtering functionality
 - Improve user interface for better usability
-- Add graphical interface using C-based GUI frameworks
+- Add graphical interface using C-based GUI frameworks 
